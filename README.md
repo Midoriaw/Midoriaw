@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img width="600" height="400" alt="Midoriaw" src="https://github.com/user-attachments/assets/dd6383e6-419d-4f2f-bb41-d41e49e19b00" />
+  <img width="600" height="450" alt="Midoriaw" src="https://github.com/user-attachments/assets/dd6383e6-419d-4f2f-bb41-d41e49e19b00" />
 </p>
 
 ---

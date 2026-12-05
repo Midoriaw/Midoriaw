@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Midoriaw/Midoriaw/main/assets/divider.jpg" height="300" alt="Midoriaw"/>
+  <img src="https://raw.githubusercontent.com/Midoriaw/Midoriaw/main/chibi.webp" height="400" alt="Midoriaw"/>
 </p>
 
 ---

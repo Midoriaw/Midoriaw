@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Midoriaw&theme=dark&hide_border=true" alt="GitHub Streak" height="150px"/>
+  <img src="https://i.pinimg.com/736x/da/ad/b7/daadb7180f7cdf60c0b96014db1a8f60.jpg="150px"/>
 </p>
 
 ---

@@ -23,8 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.jpg" width="150"/><br/>
-  <sub>Async backend · Web scraping · Automation</sub>
+  <img src="https://raw.githubusercontent.com/Midoriaw/Midoriaw/main/assets/divider.jpg" height="300" alt="Midoriaw"/>
 </p>
 
 ---

@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.jpg" width="500"/><br/>
+  <img src="assets/divider.jpg" width="150"/><br/>
   <sub>Async backend · Web scraping · Automation</sub>
 </p>
 

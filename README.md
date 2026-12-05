@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.jpg" width="500" alt="Midoriaw"/>
+  <img src="assets/divider.jpg" width="500" style="border-radius:16px"/>
 </p>
 
 ---

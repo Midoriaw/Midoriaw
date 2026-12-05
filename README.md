@@ -23,8 +23,8 @@
 </p>
 
 <p align="center">
-</p><img width="600" height="900" alt="chibi_goth_upper_torso_breathing" src="https://github.com/user-attachments/assets/dd6383e6-419d-4f2f-bb41-d41e49e19b00" />
-
+  <img height="450" alt="Midoriaw" src="https://github.com/user-attachments/assets/dd6383e6-419d-4f2f-bb41-d41e49e19b00" />
+</p>
 
 ---
 
